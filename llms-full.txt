@@ -179,9 +179,7 @@ UMAY TÜM BİLİŞİM bu hizmetlerin başvuru sürecine aracılık eder.
 
 ### Ödeme Seçenekleri
 1. Online kredi kartı (taksitli) — odeme.umaybilisim.com.tr
-2. Havale/EFT:
-   - **Akbank**: TR20 0004 6000 2788 8000 2875 87 (Sakarya/Adapazarı Şubesi)
-   - **TEB**: TR05 0003 2000 0000 0086 0180 73 (Sakarya/Adapazarı Şubesi)
+2. Havale/EFT: hesap bilgileri başvuru sırasında müşteriye doğrudan iletilir (sitede yayımlanmaz)
 3. Kapıda nakit (anlaşmalı bölgeler)
 
 ---
