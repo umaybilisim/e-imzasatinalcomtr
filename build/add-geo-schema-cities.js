@@ -110,7 +110,7 @@ function buildQuickAnswers(cityName) {
 
       <article class="geo-answer-card" style="background:#fff;padding:24px 26px;border-radius:12px;border-left:4px solid var(--wa);box-shadow:0 1px 3px rgba(0,0,0,.06)">
         <h3 style="margin:0 0 10px;font-size:1.05rem;color:var(--navy)">${cityName}'de e-imza fiyatları ne kadar?</h3>
-        <p style="margin:0;color:#475569;font-size:.95rem;line-height:1.6">2026 itibarıyla ${cityName}'de Ayyıldız e-imza paketleri: <strong>1 yıllık 2.750 TL, 2 yıllık 3.099 TL, 3 yıllık 3.750 TL</strong> (KDV dahil). Kart okuyucu ve ${cityName}'ye kargo ücreti pakete dahildir.</p>
+        <p style="margin:0;color:#475569;font-size:.95rem;line-height:1.6">2026 itibarıyla ${cityName}'de Ayyıldız e-imza paketleri: <strong>1 yıllık 2.750 TL, 2 yıllık 3.099 TL, 3 yıllık 3.750 TL</strong> (KDV dahil). Kart okuyucu pakete dahildir; kargo ücreti müşteriye aittir.</p>
       </article>
 
       <article class="geo-answer-card" style="background:#fff;padding:24px 26px;border-radius:12px;border-left:4px solid var(--accent);box-shadow:0 1px 3px rgba(0,0,0,.06)">

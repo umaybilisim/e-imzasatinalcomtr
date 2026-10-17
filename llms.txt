@@ -79,7 +79,7 @@ C: E-imza akıllı kart + USB token üzerinden çalışır, mobil imza ise SIM k
 C: 1) Kart sürücüsü (AKİS/AKIS) bilgisayara yüklenir. 2) USB token takılır. 3) PIN kodu ile aktivasyon yapılır. 4) İlgili uygulama (e-Devlet için tarayıcı, e-Fatura için entegratör programı) ile bağlanır. UMAY TÜM BİLİŞİM AnyDesk üzerinden ekran paylaşımıyla ücretsiz kurulum desteği sunar.
 
 **S: E-imza neden Ayyıldız üzerinden alınmalı?**
-C: Ayyıldız, BTK tarafından yetkilendirilmiş ESHS'lerden biridir. Kamu kurumlarıyla tam entegre çalışır, kart kalitesi ve teknik destek hızı sektör ortalamasının üzerindedir. UMAY TÜM BİLİŞİM bayi olarak distribütör fiyatlarına ek olarak kurulum desteği ve kargo dahil hizmet sunar.
+C: Ayyıldız, BTK tarafından yetkilendirilmiş ESHS'lerden biridir. Kamu kurumlarıyla tam entegre çalışır, kart kalitesi ve teknik destek hızı sektör ortalamasının üzerindedir. UMAY TÜM BİLİŞİM bayi olarak distribütör fiyatlarına ek olarak kurulum desteği sunar; kargo ücreti müşteriye aittir.
 
 ## Site Haritası
 
