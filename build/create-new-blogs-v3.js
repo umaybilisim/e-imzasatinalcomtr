@@ -261,7 +261,7 @@ ${related}
   </div>
 </div>
 <a href="https://wa.me/908507771145" class="fab-wa" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
-<script defer src="../assets/js/main.js?v=20261008"></script>
+<script defer src="../assets/js/main.js?v=20261127"></script>
 </body>
 </html>`;
 }

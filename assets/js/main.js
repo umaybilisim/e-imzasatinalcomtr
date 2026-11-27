@@ -100,10 +100,23 @@
 
   // WhatsApp — buton ve popup, siteden geldiği belli olan hazır mesajla açılır
   var WA_NUMBER = "908507771145";
-  var WA_TEXT = "Merhaba, eimzasatinal.com.tr sitesinden yazıyorum. Yardımcı olabilir misiniz?";
+  // Mesaj sayfa konusunu (e-imza / KEP / e-fatura / e-arşiv) içerir — WhatsApp botu sektörü buradan anlar.
+  // Statik linkler build/wa-mesaj-konu.py ile ayarlanır; burası buton, popup ve metinsiz linkler içindir.
+  var WA_PREFIX = "Merhaba, eimzasatinal.com.tr sitesinden yazıyorum. ";
+  var pageFile = (location.pathname.split("/").pop() || "").toLowerCase();
+  var WA_TOPIC_TEXT = "E-imza hakkında bilgi almak istiyorum.";
+  if (pageFile.indexOf("kep") !== -1) WA_TOPIC_TEXT = "KEP adresi hakkında bilgi almak istiyorum.";
+  else if (pageFile.indexOf("e-fatura") !== -1) WA_TOPIC_TEXT = "E-fatura için e-imza hakkında bilgi almak istiyorum.";
+  else if (pageFile.indexOf("e-arsiv") !== -1) WA_TOPIC_TEXT = "E-arşiv için e-imza hakkında bilgi almak istiyorum.";
+  else if (pageFile.indexOf("mali-muhur") !== -1) WA_TOPIC_TEXT = "Mali mühür hakkında bilgi almak istiyorum.";
+  var WA_TEXT = WA_PREFIX + WA_TOPIC_TEXT;
   var waHref = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(WA_TEXT);
   var waFab = document.querySelector(".fab-wa");
   if (waFab) waFab.setAttribute("href", waHref);
+  document.querySelectorAll('a[href*="wa.me/"]').forEach(function (a) {
+    var h = a.getAttribute("href") || "";
+    if (!/[?&]text=./.test(h)) a.setAttribute("href", waHref);
+  });
 
   // WhatsApp popup — sayfa açıldıktan 10 sn sonra çıkar ve "ding" sesi çalar
   var waPopup = document.getElementById('waPopup');
