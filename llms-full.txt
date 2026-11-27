@@ -35,7 +35,7 @@ Türkiye'de 5070 sayılı Kanun kapsamında BTK tarafından yetkilendirilmiş ES
 ### Sertifika Türleri
 - **Bireysel NES**: Gerçek kişiler için
 - **Kurumsal NES**: Tüzel kişi temsilcisi olarak çalışan gerçek kişi için (yetki vekaleti gerekli)
-- **Mali Mühür (e-Mühür)**: GİB tarafından kurumlara verilen, tüzel kişi adına imza atan sertifika
+- **Mali Mühür (e-Mühür)**: TÜBİTAK BİLGEM Kamu SM tarafından üretilen, tüzel kişiye verilen ve mali belgeleri (e-Fatura, e-Defter, e-Arşiv) mühürleyen sertifika. UMAY TÜM BİLİŞİM mali mühür satışı yapar; kargo yoktur, kart imza yetkilisine elden teslim edilir. Sayfa: https://www.e-imzasatinal.com.tr/mali-muhur
 - **Test/Eğitim Sertifikası**: Geliştirme ve test amaçlı
 
 ### Kart ve Token Tipleri
@@ -63,7 +63,7 @@ Türkiye'de 5070 sayılı Kanun kapsamında BTK tarafından yetkilendirilmiş ES
 Tüm paketlere kart okuyucu (USB token), ücretsiz uzaktan kurulum ve sertifika süresi boyunca teknik destek dahildir.
 
 **Ek Ürünler (yaklaşık pazar aralığı):**
-- Mali Mühür (GİB, 3 yıl): ~4.000-6.000 TL
+- Mali Mühür (Kamu SM, 3 yıl): güncel fiyat için WhatsApp; kargo yok, elden teslim
 - KEP hesabı (yıllık): ~500-800 TL
 - Zaman damgası: kullanıma göre paket
 

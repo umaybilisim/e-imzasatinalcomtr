@@ -27,6 +27,13 @@
 - **Kullanım alanları**: e-Devlet, UYAP (mahkeme sistemi), EKAP (kamu ihale), e-Fatura, e-Defter, e-Arşiv, MERSİS, KEP, SGK işveren işlemleri, vergi dairesi, üniversite başvuruları (akademik), KVKK Veri Sorumluları Sicili (VERBİS)
 - **Sayfa**: https://www.e-imzasatinal.com.tr/e-imza
 
+### Mali Mühür (Kamu SM)
+- Tüzel kişilere verilen, e-Fatura, e-Defter, e-Arşiv, e-İrsaliye gibi mali belgeleri mühürlemek için kullanılan sertifika; TÜBİTAK BİLGEM Kamu SM tarafından üretilir (AYYILDIZ İMZA ürünü değildir)
+- UMAY TÜM BİLİŞİM mali mühür satışı, başvuru ve kurulum desteği verir
+- **Teslimat**: Kargo ile gönderim yoktur; mali mühür kartı şirketin imza yetkilisine elden teslim edilir
+- **Geçerlilik**: 3 yıl (Kamu SM)
+- **Sayfa**: https://www.e-imzasatinal.com.tr/mali-muhur
+
 ### KEP (Kayıtlı Elektronik Posta)
 - **Zorunlu kullananlar**: Anonim şirketler (A.Ş.), limited şirketler (LTD.ŞTİ.), sermayesi paylara bölünmüş komandit şirketler — 6102 sayılı Türk Ticaret Kanunu Madde 18/3 gereği
 - **Hukuki nitelik**: BTK denetimli, mahkemelerde delil değeri olan resmi e-posta
