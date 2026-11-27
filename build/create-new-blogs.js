@@ -778,6 +778,7 @@ function renderBody(b) {
       <a href="/">Anasayfa</a>
       <a href="../e-imza">E-İmza</a>
       <a href="../kep">KEP</a>
+      <a href="/mali-muhur">Mali Mühür</a>
       <a href="../hizmetler">Hizmetler</a>
       <a href="../blog">Blog</a>
       <a href="../sss">SSS</a>

@@ -96,7 +96,7 @@ button{font-family:inherit;cursor:pointer;border:none}
 .nav-toggle.is-open span:nth-child(2){opacity:0}
 .nav-toggle.is-open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 
-@media (max-width:900px){
+@media (max-width:1024px){
   .nav{
     position:fixed;top:var(--header-h);left:0;right:0;
     background:var(--white);flex-direction:column;align-items:stretch;
@@ -429,3 +429,13 @@ button{font-family:inherit;cursor:pointer;border:none}
 .footer-dealer{font-size:.85rem;line-height:1.6;color:#cbd5e1;margin:0 0 20px;padding-top:20px;border-top:1px solid rgba(255,255,255,.08)}
 .footer-dealer .dealer-name{font-weight:800;font-size:14px;color:#ffffff;text-decoration:underline;text-underline-offset:2px}
 .footer-dealer a{color:#e2e8f0;text-decoration:underline}
+
+/* Menü: "Mali Mühür" eklendi — orta genişlikte tek satırda kalsın (2026-11-27) */
+@media (min-width:1025px){.brand,.nav a{white-space:nowrap}}
+@media (min-width:1025px){
+  .brand{font-size:.95rem;gap:8px}
+  .nav{gap:0}
+  .nav a{padding:8px 7px;font-size:.86rem}
+  .nav a.btn{padding:8px 10px}
+  .nav-cta{margin-left:4px}
+}
