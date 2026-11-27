@@ -265,12 +265,12 @@
           <span style="background:var(--wa);color:#fff;font-size:.7rem;font-weight:800;letter-spacing:.5px;padding:4px 10px;border-radius:999px">📌 ÖZET</span>
           <span style="font-size:.85rem;color:#475569">2026 itibarıyla güncel · UMAY TÜM BİLİŞİM Editör Ekibi tarafından doğrulanmıştır</span>
         </div>
-        <p style="margin:0;color:#0f172a;font-size:1rem;line-height:1.65"><strong>E-imza tarayıcı eklentisi</strong>, web tarayıcısının (Chrome, Edge, Firefox) e-imza kartınızla iletişim kurmasını sağlar. <strong>Chrome ve Edge için</strong> tek bir resmi eklenti yeterli (Ayyıldız İmzala). <strong>Firefox için</strong> NSS kütüphanesi tanıtılır. Tüm tarayıcılarda kullanım: AKİS sürücüsü → tarayıcı eklentisi → e-Devlet/UYAP/EKAP girişinde otomatik algılama.</p>
+        <p style="margin:0;color:#0f172a;font-size:1rem;line-height:1.65"><strong>E-imza tarayıcı eklentisi</strong>, web tarayıcısının (Chrome, Edge, Firefox) USB e-imza cihazınızla iletişim kurmasını sağlar. <strong>Chrome ve Edge için</strong> tek bir resmi eklenti yeterli (Ayyıldız İmzala). <strong>Firefox için</strong> NSS kütüphanesi tanıtılır. Tüm tarayıcılarda kullanım: AKİS sürücüsü → tarayıcı eklentisi → e-Devlet/UYAP/EKAP girişinde otomatik algılama.</p>
       </aside>
 
       <h2>Tarayıcı Eklentisi Neden Gerekli?</h2>
-      <p>E-imza ile web tabanlı işlemler (e-Devlet, <a href="/sozluk#ekap" class="term-link">EKAP</a>, <a href="/sozluk#uyap" class="term-link">UYAP</a>, <a href="/sozluk#mersis" class="term-link">MERSİS</a>, GİB) yapabilmek için tarayıcının <strong>kriptografik kart ile iletişim kurabilmesi</strong> gerekir. Bu iletişimi sağlayan ara katmana <strong>tarayıcı eklentisi</strong> denir.</p>
-      <p><a href="/sozluk#akis" class="term-link">AKİS</a> sürücüsü kartı işletim sistemine tanıtırken, tarayıcı eklentisi <strong>web sayfasının</strong> bu kartla konuşmasını sağlar. İkisi de gereklidir.</p>
+      <p>E-imza ile web tabanlı işlemler (e-Devlet, <a href="/sozluk#ekap" class="term-link">EKAP</a>, <a href="/sozluk#uyap" class="term-link">UYAP</a>, <a href="/sozluk#mersis" class="term-link">MERSİS</a>, GİB) yapabilmek için tarayıcının <strong>kriptografik cihaz ile iletişim kurabilmesi</strong> gerekir. Bu iletişimi sağlayan ara katmana <strong>tarayıcı eklentisi</strong> denir.</p>
+      <p><a href="/sozluk#akis" class="term-link">AKİS</a> sürücüsü USB e-imza cihazını işletim sistemine tanıtırken, tarayıcı eklentisi <strong>web sayfasının</strong> bu kartla konuşmasını sağlar. İkisi de gereklidir.</p>
 
       <!-- BLOG-CTA-V1 -->
       <aside class="blog-cta blog-cta--compact" aria-label="E-imza başvurusu">
@@ -309,7 +309,7 @@
       <h2>Firefox İçin Kurulum (NSS Modülü)</h2>
       <p>Firefox, kendi <strong>NSS (Network Security Services)</strong> kütüphanesini kullanır. Bu nedenle PKCS#11 modülü manuel olarak tanıtılır:</p>
       <div class="steps">
-        <div class="step"><h3>1. AKİS Yüklendi mi Kontrol Et</h3><p>AKİS yüklü değilse Firefox kartı göremez. Önce AKİS sürücüsünü yükleyin.</p></div>
+        <div class="step"><h3>1. AKİS Yüklendi mi Kontrol Et</h3><p>AKİS yüklü değilse Firefox cihazı göremez. Önce AKİS sürücüsünü yükleyin.</p></div>
         <div class="step"><h3>2. Firefox Ayarları</h3><p>Firefox menüsünden <strong>Ayarlar → Gizlilik ve Güvenlik → Sertifikalar → Güvenlik Aygıtları</strong> bölümüne gidin.</p></div>
         <div class="step"><h3>3. Yeni PKCS#11 Modülü</h3><p><strong>"Yükle"</strong> butonuna basın. Modül adı: <code>AKIS</code>. Modül dosyası genellikle <code>C:\Windows\System32\akisp11.dll</code> konumundadır.</p></div>
         <div class="step"><h3>4. Tamam → Yeniden Başlat</h3><p>Tamam'a basın ve Firefox'u yeniden başlatın.</p></div>
@@ -334,7 +334,7 @@
 
       <h2>Sorun Giderme</h2>
       <p>Java, sürücü ve "imza socket" hataları için <a href="e-imza-hatalari-ve-cozumleri">E-İmza Hataları ve Çözümleri</a> rehberimizde adım adım çözümler var.</p>
-      <h3>"Eklenti çalışmıyor / kart algılanmıyor"</h3>
+      <h3>"Eklenti çalışmıyor / cihaz algılanmıyor"</h3>
       <ul>
         <li>AKİS sürücüsünün güncel sürümünü yeniden yükleyin</li>
         <li>Bilgisayarı yeniden başlatın</li>
@@ -356,7 +356,7 @@
         <div class="blog-cta__text">
           <span class="blog-cta__eyebrow">Uzaktan Kurulum</span>
           <span class="blog-cta__title">E-imzanız yoksa ya da süresi dolduysa, kurulumu dahil teslim edelim</span>
-          <p class="blog-cta__desc">Ayyıldız e-imzanızı WhatsApp üzerinden başlatın. Kart elinize ulaştığında sürücü, eklenti ve tarayıcı ayarlarını uzaktan birlikte kuruyoruz.</p>
+          <p class="blog-cta__desc">Ayyıldız e-imzanızı WhatsApp üzerinden başlatın. USB e-imza cihazınız elinize ulaştığında sürücü, eklenti ve tarayıcı ayarlarını uzaktan birlikte kuruyoruz.</p>
           <div class="blog-cta__prices"><span>1 Yıl 3.000 TL</span><span>2 Yıl 3.500 TL</span><span>3 Yıl 4.000 TL</span><span>KDV dahil</span></div>
         </div>
         <div class="blog-cta__actions">

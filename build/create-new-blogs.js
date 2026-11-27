@@ -79,12 +79,12 @@ const blogs = [
       <div class="steps">
         <div class="step"><h3>İhtiyaç Tespiti</h3><p>Firmanızın e-Fatura, e-Arşiv veya e-Defter sistemine geçişinin zorunlu olup olmadığını GİB cirosal eşikleriyle kontrol edin.</p></div>
         <div class="step"><h3>GİB İnteraktif Vergi Dairesi Başvurusu</h3><p>İnteraktif Vergi Dairesi sitesinden başvuru oluşturun. Şirket vergi numarası ve yetkili kişi kimliği ile.</p></div>
-        <div class="step"><h3>Kart ve Sertifika Teslimi</h3><p>Onay sonrası mali mühür kartınız kargo ile firmanıza ulaşır. Genellikle 5-10 iş günü.</p></div>
-        <div class="step"><h3>Sürücü Kurulumu</h3><p>AKİS veya kart üreticisinin sürücüsü bilgisayara yüklenir. PIN kodu ile aktivasyon yapılır.</p></div>
+        <div class="step"><h3>Cihaz ve Sertifika Teslimi</h3><p>Onay sonrası mali mühür kartınız kargo ile firmanıza ulaşır. Genellikle 5-10 iş günü.</p></div>
+        <div class="step"><h3>Sürücü Kurulumu</h3><p>AKİS veya cihaz üreticisinin sürücüsü bilgisayara yüklenir. PIN kodu ile aktivasyon yapılır.</p></div>
       </div>
 
       <h2>Mali Mühür Fiyatları (2026)</h2>
-      <p>Mali mühür fiyatları kart üreticisine ve süreye göre değişir. 2026 itibarıyla yaklaşık aralıklar:</p>
+      <p>Mali mühür fiyatları cihaz üreticisine ve süreye göre değişir. 2026 itibarıyla yaklaşık aralıklar:</p>
       <ul>
         <li><strong>1 yıllık mali mühür:</strong> 1.500-2.000 TL</li>
         <li><strong>3 yıllık mali mühür:</strong> 3.000-4.500 TL</li>
@@ -124,7 +124,7 @@ const blogs = [
     section: "Teknik Rehber",
     keywords: ["e-imza e-devlet", "e-devlet e-imza giriş", "turkiye.gov.tr e-imza", "e-devlet kapısı e-imza", "AKİS e-devlet"],
     wordCount: 1700,
-    tldr: "<strong>E-imza ile e-Devlet girişi</strong>, kart ve okuyucu hazır olduktan sonra 4 adımda tamamlanır: (1) <a href='https://www.turkiye.gov.tr' target='_blank' rel='noopener'>turkiye.gov.tr</a> sayfasında 'E-İmza' seçeneği seçilir, (2) tarayıcı eklentisi kartı algılar, (3) sertifika listesinden seçim yapılır, (4) <strong>PIN</strong> girilir. Sorun yaşarsanız genellikle AKİS sürücüsü veya tarayıcı eklentisi eksiktir.",
+    tldr: "<strong>E-imza ile e-Devlet girişi</strong>, USB e-imza cihazınız hazır olduktan sonra 4 adımda tamamlanır: (1) <a href='https://www.turkiye.gov.tr' target='_blank' rel='noopener'>turkiye.gov.tr</a> sayfasında 'E-İmza' seçeneği seçilir, (2) tarayıcı eklentisi USB e-imza cihazını algılar, (3) sertifika listesinden seçim yapılır, (4) <strong>PIN</strong> girilir. Sorun yaşarsanız genellikle AKİS sürücüsü veya tarayıcı eklentisi eksiktir.",
     citations: [
       { name: "e-Devlet Kapısı — Resmi Site", url: "https://www.turkiye.gov.tr" },
       { name: "AYYILDIZ İMZA BİLGİ GÜVENLİĞİ VE TEKNOLOJİLERİ A.Ş. — Sürücüler", url: "https://www.ayyildizimza.com.tr/" },
@@ -133,14 +133,14 @@ const blogs = [
     mentions: ["e-imza", "e-devlet", "akis", "nes"],
     howto: {
       name: "E-Devlet'e E-İmza ile Giriş",
-      description: "Türkiye.gov.tr (e-Devlet) sitesine e-imza kartınızla giriş yapmak için 5 adımlı resmi rehber.",
+      description: "Türkiye.gov.tr (e-Devlet) sitesine USB e-imza cihazınızla giriş yapmak için 5 adımlı resmi rehber.",
       totalTime: "PT5M",
       steps: [
         { name: "AKİS Sürücüsünü ve Tarayıcı Eklentisini Doğrulayın", text: "Bilgisayarınızda AKİS Kart İzleme Aracı yüklü olmalı ve tarayıcı (Chrome/Edge/Firefox) e-imza eklentisi aktif olmalıdır. Yoksa önce <a href='/blog/e-imza-tarayici-eklentisi-kurulumu'>kurulum rehberi</a>ni takip edin." },
         { name: "USB Token'ı Takın", text: "Ayyıldız USB token'ınızı bilgisayarın bir USB portuna takın. Sistem tepsisinde AKİS simgesinin yeşil olduğunu kontrol edin." },
         { name: "e-Devlet'e Gidin", text: "Tarayıcınızda <a href='https://www.turkiye.gov.tr' target='_blank' rel='noopener'>turkiye.gov.tr</a> adresine gidin. 'Giriş Yap' butonuna basın." },
-        { name: "E-İmza Seçeneğini Seçin", text: "Açılan giriş ekranında 'Elektronik İmza' sekmesini seçin. Sistem otomatik olarak kartınızı algılayacaktır." },
-        { name: "Sertifika Seçin ve PIN Girin", text: "Açılan pencerede sertifikanızı seçin. PIN kodunuzu girin (genelde 6 haneli). 3 hatalı PIN denemesinde kart bloke olur — PUK kodu ile açılabilir." }
+        { name: "E-İmza Seçeneğini Seçin", text: "Açılan giriş ekranında 'Elektronik İmza' sekmesini seçin. Sistem otomatik olarak USB e-imza cihazınızı algılayacaktır." },
+        { name: "Sertifika Seçin ve PIN Girin", text: "Açılan pencerede sertifikanızı seçin. PIN kodunuzu girin (genelde 6 haneli). 3 hatalı PIN denemesinde USB e-imza cihazı bloke olur — PUK kodu ile açılabilir." }
       ]
     },
     body: `
@@ -151,17 +151,17 @@ const blogs = [
       <h2>E-İmza ile Giriş İçin Gereksinimler</h2>
       <ul>
         <li><strong>Geçerli bir e-imza sertifikası</strong> (Ayyıldız NES — süresi dolmuş olmamalı)</li>
-        <li><strong>USB token veya akıllı kart + okuyucu</strong></li>
-        <li><strong>AKİS sürücüsü</strong> (TÜBİTAK BİLGEM AKİS kart sürücüsü)</li>
+        <li><strong>USB e-imza cihazı (USB token)</strong></li>
+        <li><strong>AKİS sürücüsü</strong> (TÜBİTAK BİLGEM AKİS sürücüsü)</li>
         <li><strong>Tarayıcı eklentisi</strong> (Chrome, Edge veya Firefox için)</li>
         <li><strong>Java Runtime Environment</strong> (bazı işlemlerde gerekli olabilir)</li>
-        <li><strong>PIN kodu</strong> (kart ile birlikte size iletilen 4-8 haneli şifre)</li>
+        <li><strong>PIN kodu</strong> (cihaz ile birlikte size iletilen 4-8 haneli şifre)</li>
       </ul>
 
       <h2>Adım Adım E-Devlet Giriş Süreci</h2>
       <div class="steps">
         <div class="step"><h3>1. AKİS ve Eklentiyi Doğrula</h3><p>Sistem tepsisinde <strong>AKİS</strong> simgesi yeşil olmalı. Tarayıcıda <strong>e-imza eklentisi</strong> aktif olmalı.</p></div>
-        <div class="step"><h3>2. USB Token Tak</h3><p>USB token bilgisayara takıldığında <strong>"kart algılandı"</strong> bildirimi gelir.</p></div>
+        <div class="step"><h3>2. USB Token Tak</h3><p>USB token bilgisayara takıldığında <strong>"cihaz algılandı"</strong> bildirimi gelir.</p></div>
         <div class="step"><h3>3. turkiye.gov.tr'ye Git</h3><p>Tarayıcıdan <strong>turkiye.gov.tr</strong> sayfasını açın. Sağ üstte <strong>"Giriş Yap"</strong> butonuna basın.</p></div>
         <div class="step"><h3>4. "Elektronik İmza" Sekmesini Seç</h3><p>Açılan giriş ekranında <strong>"Elektronik İmza"</strong> sekmesini seçin.</p></div>
         <div class="step"><h3>5. Sertifikanı Seç</h3><p>Açılan pencerede e-imza sertifikanız listelenir. Seçip <strong>"İmzala"</strong> butonuna basın.</p></div>
@@ -169,12 +169,12 @@ const blogs = [
       </div>
 
       <div class="callout">
-        <strong>Güvenlik:</strong> PIN kodunuzu kimseyle paylaşmayın. Kart fiziksel olarak elinizden çıkarsa hemen sertifika iptal başvurusu yapın.
+        <strong>Güvenlik:</strong> PIN kodunuzu kimseyle paylaşmayın. USB e-imza cihazı elinizden çıkarsa hemen sertifika iptal başvurusu yapın.
       </div>
 
       <h2>Sık Karşılaşılan Sorunlar ve Çözümleri</h2>
 
-      <h3>Sorun 1: "Kart Algılanmıyor"</h3>
+      <h3>Sorun 1: "Cihaz Algılanmıyor"</h3>
       <ul>
         <li>USB token başka bir USB porta takın</li>
         <li>AKİS uygulamasını yeniden başlatın</li>
@@ -191,9 +191,9 @@ const blogs = [
 
       <h3>Sorun 3: "PIN Yanlış" Hatası</h3>
       <ul>
-        <li>3 hatalı denemede kart bloke olur</li>
+        <li>3 hatalı denemede cihaz bloke olur</li>
         <li>PUK kodu ile açılabilir</li>
-        <li>PUK'ı 5 kez hatalı girerseniz kart kalıcı olarak kilitlenir</li>
+        <li>PUK'ı 5 kez hatalı girerseniz cihaz kalıcı olarak kilitlenir</li>
         <li>Detaylar için <a href="/blog/e-imza-suresi-doldu-ne-yapilmali">e-imza yenileme rehberimize</a> bakın</li>
       </ul>
 
@@ -236,7 +236,7 @@ const blogs = [
     section: "Teknik Rehber",
     keywords: ["e-imza tarayıcı eklentisi", "Chrome e-imza", "Edge e-imza", "Firefox e-imza", "AKİS eklenti", "e-imza Java"],
     wordCount: 1600,
-    tldr: "<strong>E-imza tarayıcı eklentisi</strong>, web tarayıcısının (Chrome, Edge, Firefox) e-imza kartınızla iletişim kurmasını sağlar. <strong>Chrome ve Edge için</strong> tek bir resmi eklenti yeterli (Ayyıldız İmzala). <strong>Firefox için</strong> NSS kütüphanesi tanıtılır. Tüm tarayıcılarda kullanım: AKİS sürücüsü → tarayıcı eklentisi → e-Devlet/UYAP/EKAP girişinde otomatik algılama.",
+    tldr: "<strong>E-imza tarayıcı eklentisi</strong>, web tarayıcısının (Chrome, Edge, Firefox) USB e-imza cihazınızla iletişim kurmasını sağlar. <strong>Chrome ve Edge için</strong> tek bir resmi eklenti yeterli (Ayyıldız İmzala). <strong>Firefox için</strong> NSS kütüphanesi tanıtılır. Tüm tarayıcılarda kullanım: AKİS sürücüsü → tarayıcı eklentisi → e-Devlet/UYAP/EKAP girişinde otomatik algılama.",
     citations: [
       { name: "AYYILDIZ İMZA BİLGİ GÜVENLİĞİ VE TEKNOLOJİLERİ A.Ş. — Sürücüler", url: "https://www.ayyildizimza.com.tr/" },
       { name: "Mozilla NSS Kütüphanesi", url: "https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS" },
@@ -257,8 +257,8 @@ const blogs = [
     },
     body: `
       <h2>Tarayıcı Eklentisi Neden Gerekli?</h2>
-      <p>E-imza ile web tabanlı işlemler (e-Devlet, EKAP, UYAP, MERSİS, GİB) yapabilmek için tarayıcının <strong>kriptografik kart ile iletişim kurabilmesi</strong> gerekir. Bu iletişimi sağlayan ara katmana <strong>tarayıcı eklentisi</strong> denir.</p>
-      <p>AKİS sürücüsü kartı işletim sistemine tanıtırken, tarayıcı eklentisi <strong>web sayfasının</strong> bu kartla konuşmasını sağlar. İkisi de gereklidir.</p>
+      <p>E-imza ile web tabanlı işlemler (e-Devlet, EKAP, UYAP, MERSİS, GİB) yapabilmek için tarayıcının <strong>kriptografik cihaz ile iletişim kurabilmesi</strong> gerekir. Bu iletişimi sağlayan ara katmana <strong>tarayıcı eklentisi</strong> denir.</p>
+      <p>AKİS sürücüsü USB e-imza cihazını işletim sistemine tanıtırken, tarayıcı eklentisi <strong>web sayfasının</strong> bu kartla konuşmasını sağlar. İkisi de gereklidir.</p>
 
       <h2>Hangi Tarayıcıda Hangi Eklenti?</h2>
       <ul>
@@ -286,7 +286,7 @@ const blogs = [
       <h2>Firefox İçin Kurulum (NSS Modülü)</h2>
       <p>Firefox, kendi <strong>NSS (Network Security Services)</strong> kütüphanesini kullanır. Bu nedenle PKCS#11 modülü manuel olarak tanıtılır:</p>
       <div class="steps">
-        <div class="step"><h3>1. AKİS Yüklendi mi Kontrol Et</h3><p>AKİS yüklü değilse Firefox kartı göremez. Önce AKİS sürücüsünü yükleyin.</p></div>
+        <div class="step"><h3>1. AKİS Yüklendi mi Kontrol Et</h3><p>AKİS yüklü değilse Firefox cihazı göremez. Önce AKİS sürücüsünü yükleyin.</p></div>
         <div class="step"><h3>2. Firefox Ayarları</h3><p>Firefox menüsünden <strong>Ayarlar → Gizlilik ve Güvenlik → Sertifikalar → Güvenlik Aygıtları</strong> bölümüne gidin.</p></div>
         <div class="step"><h3>3. Yeni PKCS#11 Modülü</h3><p><strong>"Yükle"</strong> butonuna basın. Modül adı: <code>AKIS</code>. Modül dosyası genellikle <code>C:\\Windows\\System32\\akisp11.dll</code> konumundadır.</p></div>
         <div class="step"><h3>4. Tamam → Yeniden Başlat</h3><p>Tamam'a basın ve Firefox'u yeniden başlatın.</p></div>
@@ -310,7 +310,7 @@ const blogs = [
       </ol>
 
       <h2>Sorun Giderme</h2>
-      <h3>"Eklenti çalışmıyor / kart algılanmıyor"</h3>
+      <h3>"Eklenti çalışmıyor / cihaz algılanmıyor"</h3>
       <ul>
         <li>AKİS sürücüsünün güncel sürümünü yeniden yükleyin</li>
         <li>Bilgisayarı yeniden başlatın</li>

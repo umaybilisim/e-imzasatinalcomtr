@@ -41,7 +41,7 @@ const blogConfig = {
     title: "E-İmza Kurulumu Nasıl Yapılır?",
     keywords: ["e-imza kurulumu", "AKİS", "AKIS sürücüsü", "e-imza tarayıcı eklentisi", "USB token kurulum", "e-imza Java"],
     section: "Teknik Rehber",
-    tldr: "<strong>E-imza kurulumu 5 adımda tamamlanır:</strong> (1) <strong>AKİS</strong> kart sürücüsü kurulur. (2) USB token bilgisayara takılır. (3) <strong>PIN kodu</strong> ile aktivasyon yapılır. (4) Tarayıcı eklentisi (Chrome/Edge için) kurulur. (5) Test imzası ile doğrulama yapılır. UMAY TÜM BİLİŞİM <strong>AnyDesk üzerinden ücretsiz uzaktan kurulum desteği</strong> sunar.",
+    tldr: "<strong>E-imza kurulumu 5 adımda tamamlanır:</strong> (1) <strong>AKİS</strong> AKİS sürücüsü kurulur. (2) USB token bilgisayara takılır. (3) <strong>PIN kodu</strong> ile aktivasyon yapılır. (4) Tarayıcı eklentisi (Chrome/Edge için) kurulur. (5) Test imzası ile doğrulama yapılır. UMAY TÜM BİLİŞİM <strong>AnyDesk üzerinden ücretsiz uzaktan kurulum desteği</strong> sunar.",
     citations: [
       { name: "AYYILDIZ İMZA BİLGİ GÜVENLİĞİ VE TEKNOLOJİLERİ A.Ş. — Sürücü İndirme", url: "https://www.ayyildizimza.com.tr/" },
       { name: "AKİS Kart İzleme Aracı", url: "https://www.akis.com.tr" }
@@ -53,7 +53,7 @@ const blogConfig = {
     title: "E-İmza vs Mobil İmza: Farklar ve Karşılaştırma",
     keywords: ["e-imza mobil imza farkı", "mobil imza", "Turkcell mobil imza", "Vodafone mobil imza", "hangisi daha iyi"],
     section: "Karşılaştırma Rehberi",
-    tldr: "<strong>E-imza</strong> akıllı kart + USB token ile çalışır, <strong>tek seferlik 1-3 yıllık ödemeyle</strong> alınır, tüm devlet sistemlerinde geçerlidir. <strong>Mobil imza</strong> SIM kart üzerinden çalışır, <strong>aylık abonelikle</strong> ödenir, bazı sistemlerde sınırlıdır. Yoğun kullanıcılar için e-imza, ara sıra kullanım için mobil imza önerilir.",
+    tldr: "<strong>E-imza</strong> USB e-imza cihazı (USB token) ile çalışır, <strong>tek seferlik 1-3 yıllık ödemeyle</strong> alınır, tüm devlet sistemlerinde geçerlidir. <strong>Mobil imza</strong> SIM kart üzerinden çalışır, <strong>aylık abonelikle</strong> ödenir, bazı sistemlerde sınırlıdır. Yoğun kullanıcılar için e-imza, ara sıra kullanım için mobil imza önerilir.",
     citations: [
       { name: "5070 sayılı Elektronik İmza Kanunu", url: "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5070.pdf" },
       { name: "Turkcell Mobil İmza", url: "https://www.turkcell.com.tr" },
@@ -66,7 +66,7 @@ const blogConfig = {
     title: "E-İmza Süresi Doldu — Yenileme Rehberi",
     keywords: ["e-imza süresi doldu", "e-imza yenileme", "PIN unutuldu", "PUK kodu", "e-imza süresini uzatma"],
     section: "Yenileme Rehberi",
-    tldr: "<strong>E-imza süresi bitmeden 2 hafta önce yenileme önerilir.</strong> Süre dolmadan yenilenirse mevcut karta yeni sertifika yüklenir (yenileme — hızlı). Süre dolduktan sonra yeni başvuru gerekir; bazen yeni kart da gerekebilir. <strong>PIN unutulduysa</strong> PUK kodu ile açılabilir; <strong>PUK 5 hatalı denendiyse</strong> kart kalıcı kilitlenir.",
+    tldr: "<strong>E-imza süresi bitmeden 2 hafta önce yenileme önerilir.</strong> Süre dolmadan yenilenirse mevcut cihaza yeni sertifika yüklenir (yenileme — hızlı). Süre dolduktan sonra yeni başvuru gerekir; bazen yeni cihaz da gerekebilir. <strong>PIN unutulduysa</strong> PUK kodu ile açılabilir; <strong>PUK 5 hatalı denendiyse</strong> cihaz kalıcı kilitlenir.",
     citations: [
       { name: "5070 sayılı Elektronik İmza Kanunu", url: "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5070.pdf" },
       { name: "Ayyıldız — Yenileme Süreci", url: "https://www.ayyildizimza.com.tr/" }

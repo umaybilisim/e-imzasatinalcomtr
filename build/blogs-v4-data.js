@@ -34,7 +34,7 @@ module.exports = [
       { q: "E-imza olmadan e-fatura kesilir mi?", a: "GİB e-Fatura Portalı'nda e-imza veya mali mühür olmadan fatura imzalanamaz. Özel entegratör kullanıyorsanız entegratör faturayı kendi altyapısıyla imzalayabilir; GİB e-Arşiv Portal'da ise faturalar SMS onayıyla düzenlenebilir." },
       { q: "Şahıs şirketi e-fatura için mali mühür mü e-imza mı almalı?", a: "Şahıs şirketi sahibi gerçek kişi olduğu için nitelikli e-imza ile de işlem yapabilir. E-imza aynı zamanda e-Devlet, UYAP, EKAP ve SGK işlemlerinde de kullanıldığı için çoğu şahıs şirketi için daha çok yönlü bir tercihtir." },
       { q: "E-arşiv faturada kaşe ve ıslak imza zorunlu mu?", a: "Hayır. Elektronik olarak düzenlenen faturalarda ıslak imza ve kaşe aranmaz; belgenin güvenliğini elektronik imza, mali mühür veya portal onayı sağlar." },
-      { q: "E-fatura için e-imza ne kadar sürede gelir?", a: "Başvuru onayından sonra kart aynı gün kargoya verilir; büyükşehirlere ertesi gün, diğer illere 1-2 iş günü içinde ulaşır." }
+      { q: "E-fatura için e-imza ne kadar sürede gelir?", a: "Başvuru onayından sonra USB e-imza cihazınız aynı gün kargoya verilir; büyükşehirlere ertesi gün, diğer illere 1-2 iş günü içinde ulaşır." }
     ],
     body: `
       <h2>Kısa Cevap: Hangi Yöntemi Kullandığınıza Bağlı</h2>
@@ -44,14 +44,14 @@ module.exports = [
         <tbody>
           <tr><td>Şahıs şirketi, GİB e-Fatura Portalı</td><td>Sizin imzanız</td><td>Nitelikli e-imza <em>veya</em> mali mühür</td></tr>
           <tr><td>Limited / anonim şirket, GİB e-Fatura Portalı</td><td>Şirket mührü</td><td>Mali mühür</td></tr>
-          <tr><td>Özel entegratör kullanan her mükellef</td><td>Çoğunlukla entegratör</td><td>Fatura için kart gerekmeyebilir; başvuru ve diğer işlemler için e-imza sık gerekir</td></tr>
+          <tr><td>Özel entegratör kullanan her mükellef</td><td>Çoğunlukla entegratör</td><td>Fatura için cihaz gerekmeyebilir; başvuru ve diğer işlemler için e-imza sık gerekir</td></tr>
           <tr><td>GİB e-Arşiv Portal (ücretsiz)</td><td>Portal onayı</td><td>SMS onayı; e-imza zorunlu değil</td></tr>
         </tbody>
       </table>
       <p>Hangi mükelleflerin e-faturaya geçmek zorunda olduğunu <a href="e-fatura-gecis-zorunlulugu-2026">E-Fatura Geçiş Zorunluluğu 2026</a> yazımızda ayrıntılı anlattık. Bu yazı yalnızca "imza tarafında neye ihtiyacım var?" sorusuna odaklanıyor.</p>
 ${cta({ compact: true, title: "Hangi yöntemin size uygun olduğundan emin değil misiniz?", desc: "Şirket türünüzü ve fatura hacminizi yazın, doğru çözümü önerelim.", msg: "E-fatura için e-imza almak istiyorum.", btn: "Danış" })}
       <h2>Şahıs Şirketi: E-İmza mı, Mali Mühür mü?</h2>
-      <p>Şahıs şirketi sahibi hukuken <strong>gerçek kişi</strong>dir. Bu yüzden GİB e-Fatura Portalı'nda faturalarını kendi <strong>nitelikli elektronik imzası (NES)</strong> ile imzalayabilir; isterse mali mühür de alabilir. Pratikte çoğu şahıs şirketi için <strong>e-imza daha mantıklıdır</strong>, çünkü aynı kart:</p>
+      <p>Şahıs şirketi sahibi hukuken <strong>gerçek kişi</strong>dir. Bu yüzden GİB e-Fatura Portalı'nda faturalarını kendi <strong>nitelikli elektronik imzası (NES)</strong> ile imzalayabilir; isterse mali mühür de alabilir. Pratikte çoğu şahıs şirketi için <strong>e-imza daha mantıklıdır</strong>, çünkü aynı cihaz:</p>
       <ul>
         <li>e-Devlet'e şifresiz giriş,</li>
         <li>SGK, UYAP, EKAP ve MERSİS işlemleri,</li>
@@ -63,7 +63,7 @@ ${cta({ compact: true, title: "Hangi yöntemin size uygun olduğundan emin deği
       <p>Tüzel kişiler (limited, anonim, kooperatif vb.) GİB e-Fatura Portalı'nda faturalarını <strong>mali mühür</strong> ile imzalar; şirket adına kişisel e-imza bu işin yerine geçmez. Ancak şirket yetkilisinin <strong>kişisel e-imzası</strong> yine de gerekir: MERSİS, ticaret sicili, SGK işveren işlemleri, KEP ve EKAP gibi birçok işlem yetkilinin kendi e-imzasıyla yapılır. Bu yüzden tipik bir şirkette <strong>hem mali mühür hem yetkili e-imzası</strong> bulunur.</p>
 
       <h2>Özel Entegratör Kullanıyorsanız</h2>
-      <p>Faturalarını bir özel entegratör yazılımıyla kesen mükelleflerde imzalama çoğunlukla <strong>entegratörün altyapısında</strong> yapılır; bu durumda her fatura için kartınızı takmanız gerekmez. Yine de:</p>
+      <p>Faturalarını bir özel entegratör yazılımıyla kesen mükelleflerde imzalama çoğunlukla <strong>entegratörün altyapısında</strong> yapılır; bu durumda her fatura için cihazınızı takmanız gerekmez. Yine de:</p>
       <ul>
         <li>Entegratör sözleşmesi, başvuru ve yetkilendirme adımlarında,</li>
         <li>GİB İnternet Vergi Dairesi ve e-Devlet işlemlerinde</li>
@@ -77,11 +77,11 @@ ${cta({ compact: true, title: "Hangi yöntemin size uygun olduğundan emin deği
       <p>Hayır. Elektronik ortamda düzenlenen e-fatura ve e-arşiv faturalarda <strong>ıslak imza ve kaşe aranmaz</strong>. Belgenin kimden geldiğini ve değiştirilmediğini elektronik imza, mali mühür veya portal onayı güvence altına alır. Çıktısını aldığınız bir e-arşiv faturaya kaşe basmanız da belgenin geçerliliğini değiştirmez.</p>
 
       <h2>E-Fatura İçin E-İmza Almak Ne Kadar Sürer?</h2>
-      <p>Ayyıldız e-imza başvurusu WhatsApp üzerinden başlar; bireysel başvuruda kimlik fotoğrafı, firma yetkilisi için vergi levhası, imza sirküleri ve kimlik yeterlidir. Başvuru onayından sonra kart <strong>aynı gün kargoya</strong> verilir, büyükşehirlere ertesi gün ulaşır. Ayrıntılar için <a href="e-imza-kac-gunde-gelir">E-İmza Kaç Günde Gelir?</a> yazımıza bakın.</p>
+      <p>Ayyıldız e-imza başvurusu WhatsApp üzerinden başlar; bireysel başvuruda kimlik fotoğrafı, firma yetkilisi için vergi levhası, imza sirküleri ve kimlik yeterlidir. Başvuru onayından sonra cihaz <strong>aynı gün kargoya</strong> verilir, büyükşehirlere ertesi gün ulaşır. Ayrıntılar için <a href="e-imza-kac-gunde-gelir">E-İmza Kaç Günde Gelir?</a> yazımıza bakın.</p>
 
       <h2>Sık Sorulan Sorular</h2>
 `,
-    endCta: { eyebrow: "E-Fatura İçin", title: "E-faturaya geçerken e-imzanızı hazır edin", desc: "Ayyıldız e-imza başvurunuzu WhatsApp'tan başlatın, kartınız aynı gün kargoda olsun. Şirketiniz için mali mühür gerekiyorsa başvuru sürecinde de yol gösterelim.", msg: "E-fatura için e-imza almak istiyorum.", btn: "WhatsApp ile Başvur", prices: true },
+    endCta: { eyebrow: "E-Fatura İçin", title: "E-faturaya geçerken e-imzanızı hazır edin", desc: "Ayyıldız e-imza başvurunuzu WhatsApp'tan başlatın, USB e-imza cihazınız aynı gün kargoda olsun. Şirketiniz için mali mühür gerekiyorsa başvuru sürecinde de yol gösterelim.", msg: "E-fatura için e-imza almak istiyorum.", btn: "WhatsApp ile Başvur", prices: true },
     related: [
       { slug: "e-fatura-gecis-zorunlulugu-2026", title: "E-Fatura Geçiş Zorunluluğu 2026" },
       { slug: "mali-muhur-nedir-eimza-farki", title: "Mali Mühür Nedir? E-İmza ile Farkı" },
@@ -111,8 +111,8 @@ ${cta({ compact: true, title: "Hangi yöntemin size uygun olduğundan emin deği
       { q: "E-imza kaç günde gelir?", a: "Başvuru onayından sonra e-imza aynı gün kargoya verilir; büyükşehirlere ertesi gün, diğer illere 1-2 iş günü içinde ulaşır. İstanbul, Ankara ve İzmir için aynı gün kurye seçeneği vardır." },
       { q: "E-imza almak için hangi belgeler gerekir?", a: "Bireysel başvuruda TC kimlik numarası net görünen kimlik kartı fotoğrafı yeterlidir. Firma adına kullanımda vergi levhası, imza sirküleri ve yetkili kişinin kimliği istenir. Belgeler WhatsApp ile iletilir." },
       { q: "Acil e-imza lazım, aynı gün alabilir miyim?", a: "İstanbul, Ankara ve İzmir'de aynı gün kurye seçeneği mevcuttur. Belgelerinizi sabah erken iletmeniz, onay ve gönderimin aynı gün tamamlanma ihtimalini artırır." },
-      { q: "E-imza geldikten sonra hemen kullanabilir miyim?", a: "Kart ve okuyucu elinize ulaştıktan sonra sürücü ve tarayıcı kurulumu gerekir. Kurulumu uzaktan bağlantıyla birlikte yapıyoruz; genellikle aynı gün kullanmaya başlarsınız." },
-      { q: "Süresi dolan e-imzayı yenilemek de bu kadar sürer mi?", a: "Hayır, süre dolmadan yapılan yenilemede yeni sertifika mevcut kartınıza yüklenir ve kargo beklenmez; işlem çoğunlukla aynı gün tamamlanır." }
+      { q: "E-imza geldikten sonra hemen kullanabilir miyim?", a: "USB e-imza cihazınız elinize ulaştıktan sonra sürücü ve tarayıcı kurulumu gerekir. Kurulumu uzaktan bağlantıyla birlikte yapıyoruz; genellikle aynı gün kullanmaya başlarsınız." },
+      { q: "Süresi dolan e-imzayı yenilemek de bu kadar sürer mi?", a: "Hayır, süre dolmadan yapılan yenilemede yeni sertifika mevcut USB e-imza cihazınıza yüklenir ve kargo beklenmez; işlem çoğunlukla aynı gün tamamlanır." }
     ],
     body: `
       <h2>Toplam Süre: Çoğu Müşteri İçin 1-3 İş Günü</h2>
@@ -131,10 +131,10 @@ ${cta({ compact: true, title: "Hangi yöntemin size uygun olduğundan emin deği
         <div class="step"><h3>1. WhatsApp'tan başvuru</h3><p>Bireysel mi firma adına mı kullanacağınızı ve paket süresini (1, 2 veya 3 yıl) yazın.</p></div>
         <div class="step"><h3>2. Belgeler</h3><p>Bireysel: TC kimlik numarası net görünen kimlik fotoğrafı. Firma: vergi levhası, imza sirküleri ve yetkili kişinin kimliği. Fiziksel evrak göndermezsiniz.</p></div>
         <div class="step"><h3>3. Ödeme</h3><p>Online tahsilat (kredi kartı) veya havale/EFT.</p></div>
-        <div class="step"><h3>4. Onay ve üretim</h3><p>Belge onayıyla sertifika üretimi başlar; kart ve okuyucu <strong>aynı gün kargoya</strong> verilir.</p></div>
-        <div class="step"><h3>5. Teslim ve kurulum</h3><p>Kart elinize ulaşınca sürücü ve tarayıcı ayarlarını uzaktan bağlantıyla birlikte kuruyoruz.</p></div>
+        <div class="step"><h3>4. Onay ve üretim</h3><p>Belge onayıyla sertifika üretimi başlar; USB e-imza cihazınız <strong>aynı gün kargoya</strong> verilir.</p></div>
+        <div class="step"><h3>5. Teslim ve kurulum</h3><p>USB e-imza cihazınız elinize ulaşınca sürücü ve tarayıcı ayarlarını uzaktan bağlantıyla birlikte kuruyoruz.</p></div>
       </div>
-${cta({ compact: true, title: "Bugün başvurun, kartınız bugün kargoda olsun", desc: "Belgelerinizi WhatsApp'tan iletin, başvurunuzu hemen işleme alalım.", msg: "E-imza başvurusu yapmak istiyorum, ne kadar sürede gelir?", btn: "Başvuruyu Başlat" })}
+${cta({ compact: true, title: "Bugün başvurun, USB e-imza cihazınız bugün kargoda olsun", desc: "Belgelerinizi WhatsApp'tan iletin, başvurunuzu hemen işleme alalım.", msg: "E-imza başvurusu yapmak istiyorum, ne kadar sürede gelir?", btn: "Başvuruyu Başlat" })}
       <h2>Süreyi Uzatan 4 Hata</h2>
       <ul>
         <li><strong>Okunaksız kimlik fotoğrafı:</strong> TC kimlik numarası veya yüz net değilse belge tekrar istenir. Işıklı bir ortamda, flaşsız ve kenarları görünecek şekilde çekin.</li>
@@ -148,11 +148,11 @@ ${cta({ compact: true, title: "Bugün başvurun, kartınız bugün kargoda olsun
       <ul>
         <li>Belgelerinizi <strong>sabah erken</strong> iletin, onayın aynı gün tamamlanma ihtimali artar.</li>
         <li>İstanbul, Ankara veya İzmir'deyseniz <strong>aynı gün kurye</strong> seçeneğini sorun.</li>
-        <li>Mevcut e-imzanızın süresi dolmak üzereyse yeni kart yerine <a href="e-imza-yenileme-sure-uzatma">süre uzatma</a> yapın; yeni sertifika mevcut kartınıza yüklenir, kargo beklemezsiniz.</li>
+        <li>Mevcut e-imzanızın süresi dolmak üzereyse yeni cihaz yerine <a href="e-imza-yenileme-sure-uzatma">süre uzatma</a> yapın; yeni sertifika mevcut USB e-imza cihazınıza yüklenir, kargo beklemezsiniz.</li>
       </ul>
 
       <h2>Geldikten Sonra: Kurulum Ne Kadar Sürer?</h2>
-      <p>Kart ve okuyucu elinize ulaştığında sürücü, gerekirse Java ve tarayıcı eklentisi kurulmalıdır. Kendiniz yapmak isterseniz <a href="e-imza-kurulumu-nasil-yapilir">E-İmza Kurulumu</a> rehberimizi izleyebilirsiniz; isterseniz uzaktan bağlanıp birlikte kuruyoruz. Bir sorunla karşılaşırsanız <a href="e-imza-hatalari-ve-cozumleri">E-İmza Hataları ve Çözümleri</a> yazımıza bakın.</p>
+      <p>USB e-imza cihazınız elinize ulaştığında sürücü, gerekirse Java ve tarayıcı eklentisi kurulmalıdır. Kendiniz yapmak isterseniz <a href="e-imza-kurulumu-nasil-yapilir">E-İmza Kurulumu</a> rehberimizi izleyebilirsiniz; isterseniz uzaktan bağlanıp birlikte kuruyoruz. Bir sorunla karşılaşırsanız <a href="e-imza-hatalari-ve-cozumleri">E-İmza Hataları ve Çözümleri</a> yazımıza bakın.</p>
 
       <h2>Sık Sorulan Sorular</h2>
 `,

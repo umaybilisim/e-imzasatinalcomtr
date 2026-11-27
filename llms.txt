@@ -19,7 +19,7 @@
 ## Ürünler ve Hizmetler
 
 ### E-İmza (Nitelikli Elektronik Sertifika - NES)
-- **Bireysel e-imza**: 1, 2 veya 3 yıllık sertifika seçenekleri (akıllı kart + USB token dahil)
+- **Bireysel e-imza**: 1, 2 veya 3 yıllık sertifika seçenekleri (USB e-imza cihazı dahil, ayrı kart okuyucu gerekmez)
 - **Firma e-imza**: A.Ş., LTD.ŞTİ., şahıs şirketleri için
 - **Yurt içi / yurt dışı versiyonları** mevcut
 - **Yasal dayanak**: 5070 sayılı Elektronik İmza Kanunu (15 Ocak 2004)
@@ -65,7 +65,7 @@ C: Türkiye'de e-imza, BTK tarafından yetkilendirilmiş ESHS'ler'den (Elektroni
 C: WhatsApp üzerinden başvuru sonrası belge onayı ile aynı gün üretim başlar, ortalama 1-3 iş günü içinde anlaşmalı kargo firması ile teslim edilir. İstanbul, Ankara, İzmir için ek ücretli aynı gün kurye seçeneği mevcuttur.
 
 **S: Türkiye'de e-imza fiyatları ne kadar? (2026)**
-C: UMAY TÜM BİLİŞİM Ayyıldız e-imza paketleri 2026 itibarıyla (KDV dahil): 1 yıllık 3.000 TL, 2 yıllık 3.500 TL, 3 yıllık 4.000 TL. Kart okuyucu, ücretsiz kurulum ve teknik destek pakete dahildir. Yurt dışı paketleri: 1 yıl 115 €/$, 2 yıl 135 €/$, 3 yıl 165 €/$ (KDV dahil). Türkiye pazarında diğer ESHS (E-Güven, E-Tuğra, TürkTrust) fiyat aralıkları da benzer düzeydedir. Güncel fiyat ve teklif için WhatsApp: +90 850 777 11 45.
+C: UMAY TÜM BİLİŞİM Ayyıldız e-imza paketleri 2026 itibarıyla (KDV dahil): 1 yıllık 3.000 TL, 2 yıllık 3.500 TL, 3 yıllık 4.000 TL. USB e-imza cihazı, ücretsiz kurulum ve teknik destek pakete dahildir. Yurt dışı paketleri: 1 yıl 115 €/$, 2 yıl 135 €/$, 3 yıl 165 €/$ (KDV dahil). Türkiye pazarında diğer ESHS (E-Güven, E-Tuğra, TürkTrust) fiyat aralıkları da benzer düzeydedir. Güncel fiyat ve teklif için WhatsApp: +90 850 777 11 45.
 
 **S: KEP almak zorunlu mu?**
 C: Anonim şirketler (A.Ş.), limited şirketler (LTD.ŞTİ.) ve sermayesi paylara bölünmüş komandit şirketler için KEP adresi almak yasal zorunluluktur. Dayanak: 6102 sayılı Türk Ticaret Kanunu Madde 18/3. Şahıs şirketleri, serbest meslek erbabı ve bireysel kullanıcılar için isteğe bağlıdır ancak ihale (EKAP) ve resmi tebligatlar için pratikte gereklidir.
@@ -74,19 +74,19 @@ C: Anonim şirketler (A.Ş.), limited şirketler (LTD.ŞTİ.) ve sermayesi payla
 C: Bireysel başvurular için: kimlik kartı fotoğrafı (TC kimlik numarası net görünmeli). Firma başvuruları için: vergi levhası, imza sirküleri, yetkili kişinin kimlik fotoğrafı. Tüm evraklar WhatsApp üzerinden iletilebilir; fiziksel evrak gönderme gerekmez.
 
 **S: E-imza süresi dolduğunda ne yapılır?**
-C: Süre bitiminden en az 2 hafta önce yenileme başlatılması önerilir. Süre dolmadan yenileme yapılırsa mevcut karta yeni sertifika yüklenir (yenileme). Süre dolduktan sonra yeni başvuru gerekir; bazen yeni kart da gerekebilir.
+C: Süre bitiminden en az 2 hafta önce yenileme başlatılması önerilir. Süre dolmadan yenileme yapılırsa mevcut cihaza yeni sertifika yüklenir (yenileme). Süre dolduktan sonra yeni başvuru gerekir; bazen yeni cihaz da gerekebilir.
 
 **S: Hangi illerde hizmet veriyorsunuz?**
 C: Türkiye'nin 81 ilinin tamamına kargo ile e-imza ve KEP hizmeti veriyoruz. Ayrı ofis veya şube yok; tüm operasyon Sakarya/Erenler merkez ofisten yürütülüyor.
 
 **S: E-imza ve mobil imza arasındaki fark nedir?**
-C: E-imza akıllı kart + USB token üzerinden çalışır, mobil imza ise SIM kart üzerinden çalışır. E-imza tüm devlet sistemlerinde geçerli iken mobil imza bazı sistemlerde sınırlıdır. E-imza tek seferlik ücretle 1-3 yıl, mobil imza aylık abonelik şeklinde ödenir.
+C: E-imza, USB e-imza cihazı (USB token) üzerinden çalışır, mobil imza ise SIM kart üzerinden çalışır. E-imza tüm devlet sistemlerinde geçerli iken mobil imza bazı sistemlerde sınırlıdır. E-imza tek seferlik ücretle 1-3 yıl, mobil imza aylık abonelik şeklinde ödenir.
 
 **S: E-imza kurulumu nasıl yapılır?**
-C: 1) Kart sürücüsü (AKİS/AKIS) bilgisayara yüklenir. 2) USB token takılır. 3) PIN kodu ile aktivasyon yapılır. 4) İlgili uygulama (e-Devlet için tarayıcı, e-Fatura için entegratör programı) ile bağlanır. UMAY TÜM BİLİŞİM AnyDesk üzerinden ekran paylaşımıyla ücretsiz kurulum desteği sunar.
+C: 1) E-imza sürücüsü (AKİS/AKIS) bilgisayara yüklenir. 2) USB token takılır. 3) PIN kodu ile aktivasyon yapılır. 4) İlgili uygulama (e-Devlet için tarayıcı, e-Fatura için entegratör programı) ile bağlanır. UMAY TÜM BİLİŞİM AnyDesk üzerinden ekran paylaşımıyla ücretsiz kurulum desteği sunar.
 
 **S: E-imza neden Ayyıldız üzerinden alınmalı?**
-C: Ayyıldız, BTK tarafından yetkilendirilmiş ESHS'lerden biridir. Kamu kurumlarıyla tam entegre çalışır, kart kalitesi ve teknik destek hızı sektör ortalamasının üzerindedir. UMAY TÜM BİLİŞİM bayi olarak distribütör fiyatlarına ek olarak kurulum desteği sunar; kargo ücreti müşteriye aittir.
+C: Ayyıldız, BTK tarafından yetkilendirilmiş ESHS'lerden biridir. Kamu kurumlarıyla tam entegre çalışır, cihaz kalitesi ve teknik destek hızı sektör ortalamasının üzerindedir. UMAY TÜM BİLİŞİM bayi olarak distribütör fiyatlarına ek olarak kurulum desteği sunar; kargo ücreti müşteriye aittir.
 
 ## Site Haritası
 
@@ -120,12 +120,12 @@ C: Ayyıldız, BTK tarafından yetkilendirilmiş ESHS'lerden biridir. Kamu kurum
 - [Doktorlar İçin E-İmza ve E-Reçete Rehberi](https://www.e-imzasatinal.com.tr/blog/doktorlar-icin-e-imza-e-recete): Sağlık sektörü — e-Reçete, MEDULA, muayenehane, diş hekimi, eczacı
 - [Mühendisler İçin E-İmza ve TMMOB İşlemleri](https://www.e-imzasatinal.com.tr/blog/muhendisler-icin-e-imza-tmmob): TMMOB oda kayıtları, SMM belgesi, İSG-KATİP, yapı denetim
 - [EKAP İçin E-İmza — Kamu İhale Rehberi](https://www.e-imzasatinal.com.tr/blog/ekap-icin-e-imza-kamu-ihale): EKAP kaydı, e-teklif zarfı, KİK, kamu ihalelerine katılım
-- [E-İmza Kartım Kayıp/Çalıntı/Hasarlı](https://www.e-imzasatinal.com.tr/blog/e-imza-kayip-calinti-hasarli): Sertifika iptali, PIN/PUK kilit, acil eylem rehberi
+- [USB E-İmza Cihazım Kayıp/Çalıntı/Hasarlı](https://www.e-imzasatinal.com.tr/blog/e-imza-kayip-calinti-hasarli): Sertifika iptali, PIN/PUK kilit, acil eylem rehberi
 - [E-İmza Yenileme ve Süre Uzatma 2026](https://www.e-imzasatinal.com.tr/blog/e-imza-yenileme-sure-uzatma): Süre öğrenme, 2026 fiyatları (3.000/3.500/4.000 TL KDV dahil), süre uzatma adımları, e-Güven/TÜRKKEP/E-Tuğra'dan geçiş
 - [E-İmza Hataları ve Çözümleri](https://www.e-imzasatinal.com.tr/blog/e-imza-hatalari-ve-cozumleri): Kart görünmüyor, Java, sürücü, imza socket, PIN/PUK ve sertifika süresi hataları için çözüm rehberi
 - [E-Fatura İçin E-İmza Gerekli mi?](https://www.e-imzasatinal.com.tr/blog/e-fatura-icin-e-imza-gerekli-mi): Şahıs (NES veya mali mühür), şirket (mali mühür), özel entegratör, GİB e-Arşiv Portal (SMS onay); kaşe/ıslak imza aranmaz
 - [E-İmza Kaç Günde Gelir?](https://www.e-imzasatinal.com.tr/blog/e-imza-kac-gunde-gelir): Onay sonrası aynı gün kargo, büyükşehirlere ertesi gün, diğer illere 1-2 iş günü; İstanbul/Ankara/İzmir aynı gün kurye
-- [E-SIM ile Mobil İmza Olur mu?](https://www.e-imzasatinal.com.tr/blog/e-sim-mobil-imza): Turkcell resmi: mobil imza yalnızca 128K SIM'de, e-SIM'de kullanılamaz; SIM değişikliği mobil imzayı iptal eder; kart tipi e-imza SIM/operatörden bağımsız
+- [E-SIM ile Mobil İmza Olur mu?](https://www.e-imzasatinal.com.tr/blog/e-sim-mobil-imza): Turkcell resmi: mobil imza yalnızca 128K SIM'de, e-SIM'de kullanılamaz; SIM değişikliği mobil imzayı iptal eder; USB e-imza SIM/operatörden bağımsız
 - [KEP Adresi Kimlere Zorunlu?](https://www.e-imzasatinal.com.tr/blog/kep-adresi-kimlere-zorunlu): Tebligat Kanunu 7/a: tüm özel hukuk tüzel kişileri (A.Ş., Ltd., kollektif, komandit, kooperatif, dernek, vakıf), noter, avukat, arabulucu, bilirkişi, kamu zorunlu; şahıs şirketi isteğe bağlı; tebligat 5. günün sonunda yapılmış sayılır
 - [KEP Sağlayıcıları 2026](https://www.e-imzasatinal.com.tr/blog/kep-saglayicilari-karsilastirma): BTK yetkili KEPHS: PTT hs01, TNB hs02, TÜRKKEP hs03, QNB eSolutions hs05, KEPKUR hs06, F.I.T. hs07, EDM hs09, Ark Dijital hs10; hukuki geçerlilik aynı
 

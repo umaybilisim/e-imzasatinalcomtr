@@ -35,12 +35,12 @@ Türkiye'de 5070 sayılı Kanun kapsamında BTK tarafından yetkilendirilmiş ES
 ### Sertifika Türleri
 - **Bireysel NES**: Gerçek kişiler için
 - **Kurumsal NES**: Tüzel kişi temsilcisi olarak çalışan gerçek kişi için (yetki vekaleti gerekli)
-- **Mali Mühür (e-Mühür)**: TÜBİTAK BİLGEM Kamu SM tarafından üretilen, tüzel kişiye verilen ve mali belgeleri (e-Fatura, e-Defter, e-Arşiv) mühürleyen sertifika. UMAY TÜM BİLİŞİM mali mühür satışı yapar; kargo yoktur, kart imza yetkilisine elden teslim edilir. Sayfa: https://www.e-imzasatinal.com.tr/mali-muhur
+- **Mali Mühür (e-Mühür)**: TÜBİTAK BİLGEM Kamu SM tarafından üretilen, tüzel kişiye verilen ve mali belgeleri (e-Fatura, e-Defter, e-Arşiv) mühürleyen sertifika. UMAY TÜM BİLİŞİM mali mühür satışı yapar; kargo yoktur, cihaz imza yetkilisine elden teslim edilir. Sayfa: https://www.e-imzasatinal.com.tr/mali-muhur
 - **Test/Eğitim Sertifikası**: Geliştirme ve test amaçlı
 
-### Kart ve Token Tipleri
-- **Akıllı Kart (Smart Card)**: Kriptografik chip içeren plastik kart
-- **USB Token**: Akıllı kart + okuyucu entegre USB cihazı (yaygın)
+### Cihaz ve Token Tipleri
+- **Akıllı Kart (Smart Card)**: Kriptografik chip içeren plastik cihaz
+- **USB Token**: Akıllı kart çipi ve okuyucuyu tek USB cihazda birleştirir; Ayyıldız e-imza USB token olarak teslim edilir, ayrı kart okuyucu gerekmez
 - **HSM**: Yüksek güvenlikli donanım modülü (kurumsal)
 - **Bulut tabanlı (Cloud HSM)**: Uzak imzalama (yeni nesil)
 
@@ -60,7 +60,7 @@ Türkiye'de 5070 sayılı Kanun kapsamında BTK tarafından yetkilendirilmiş ES
 | Yurtdışı E-İmza | 2 yıl | 135 € / 135 $ |
 | Yurtdışı E-İmza | 3 yıl | 165 € / 165 $ |
 
-Tüm paketlere kart okuyucu (USB token), ücretsiz uzaktan kurulum ve sertifika süresi boyunca teknik destek dahildir.
+Tüm paketlere USB e-imza cihazı (USB token), ücretsiz uzaktan kurulum ve sertifika süresi boyunca teknik destek dahildir.
 
 **Ek Ürünler (yaklaşık pazar aralığı):**
 - Mali Mühür (Kamu SM, 3 yıl): güncel fiyat için WhatsApp; kargo yok, elden teslim
@@ -81,8 +81,8 @@ Tüm paketlere kart okuyucu (USB token), ücretsiz uzaktan kurulum ve sertifika 
 - Safari (Mac) için: Sınırlı destek
 
 **PIN ve PUK**:
-- PIN: 4-8 haneli kullanıcı şifresi (3 hatalı denemede kart kilitlenir)
-- PUK: PIN unutulduğunda kartı açma kodu (5 hatalı denemede kart kalıcı kilitlenir, yeni sertifika gerekir)
+- PIN: 4-8 haneli kullanıcı şifresi (3 hatalı denemede USB e-imza cihazı kilitlenir)
+- PUK: PIN unutulduğunda USB e-imza cihazını açma kodu (5 hatalı denemede USB e-imza cihazı kalıcı kilitlenir, yeni sertifika gerekir)
 
 ---
 
@@ -146,7 +146,7 @@ UMAY TÜM BİLİŞİM bu hizmetlerin başvuru sürecine aracılık eder.
 **Kullanıcı profili**: Bankalar, ödeme kuruluşları, yetkilendirilmiş kurumlar, büyük kurumsal şirketler.
 
 ### Mobil İmza
-**Tanım**: SIM kart üzerinde saklanan e-imza. Akıllı kart yerine telefonunuzla imza atarsınız.
+**Tanım**: SIM kart üzerinde saklanan e-imza. USB e-imza cihazı yerine telefonunuzla imza atarsınız.
 
 **Servis sağlayıcılar**: Turkcell Mobil İmza, Vodafone Mobil İmza, Türk Telekom Mobil İmza.
 
@@ -197,7 +197,7 @@ UMAY TÜM BİLİŞİM tarafından özel teklif iletilir. Müşteri onayı sonras
 - Firma: Vergi levhası + imza sirküleri + yetkili kişi kimliği
 
 ### Adım 4: Sertifika Üretimi (2 saat)
-Ödeme onayı sonrası başvuru AYYILDIZ İMZA'ya iletilir. Kimlik doğrulama ve sertifika üretimi AYYILDIZ İMZA tarafından yapılır ve kart/token'a yüklenir.
+Ödeme onayı sonrası başvuru AYYILDIZ İMZA'ya iletilir. Kimlik doğrulama ve sertifika üretimi AYYILDIZ İMZA tarafından yapılır ve USB e-imza cihazına (USB token) yüklenir.
 
 ### Adım 5: Kargo Teslimat (1-3 iş günü)
 Anlaşmalı kargo firması ile teslim edilir. Takip numarası WhatsApp'tan paylaşılır.

@@ -23,12 +23,12 @@ const posts = {
   "e-imza-tarayici-eklentisi-kurulumu": {
     msg: "E-imza kurulumu için destek almak istiyorum.",
     mid: { title: "Eklenti kurulumunda takıldınız mı?", desc: "Ayyıldız e-imza müşterilerimizin kurulumunu uzaktan bağlantıyla birlikte yapıyoruz." , btn: "Kurulum Desteği Al" },
-    end: { eyebrow: "Uzaktan Kurulum", title: "E-imzanız yoksa ya da süresi dolduysa, kurulumu dahil teslim edelim", desc: "Ayyıldız e-imzanızı WhatsApp üzerinden başlatın. Kart elinize ulaştığında sürücü, eklenti ve tarayıcı ayarlarını uzaktan birlikte kuruyoruz.", btn: "WhatsApp ile Yaz", prices: true }
+    end: { eyebrow: "Uzaktan Kurulum", title: "E-imzanız yoksa ya da süresi dolduysa, kurulumu dahil teslim edelim", desc: "Ayyıldız e-imzanızı WhatsApp üzerinden başlatın. USB e-imza cihazınız elinize ulaştığında sürücü, eklenti ve tarayıcı ayarlarını uzaktan birlikte kuruyoruz.", btn: "WhatsApp ile Yaz", prices: true }
   },
   "e-imza-kurulumu-nasil-yapilir": {
     msg: "E-imza kurulumu için destek almak istiyorum.",
     mid: { title: "Adımları kendiniz yapmak zorunda değilsiniz", desc: "Ayyıldız e-imza müşterilerimizin kurulumunu uzaktan bağlantıyla birlikte yapıyoruz.", btn: "Kurulum Desteği Al" },
-    end: { eyebrow: "Uzaktan Kurulum", title: "E-imzanızı alın, kurulumu biz yapalım", desc: "Ayyıldız e-imza başvurunuz WhatsApp üzerinden başlar, kartınız 1-3 iş gününde elinize ulaşır. Sürücü ve Java dahil kurulumu uzaktan birlikte tamamlıyoruz.", btn: "WhatsApp ile Yaz", prices: true }
+    end: { eyebrow: "Uzaktan Kurulum", title: "E-imzanızı alın, kurulumu biz yapalım", desc: "Ayyıldız e-imza başvurunuz WhatsApp üzerinden başlar, USB e-imza cihazınız 1-3 iş gününde elinize ulaşır. Sürücü ve Java dahil kurulumu uzaktan birlikte tamamlıyoruz.", btn: "WhatsApp ile Yaz", prices: true }
   },
   "vekaletle-e-imza-alinabilir-mi": {
     msg: "E-imza başvurusu yapmak istiyorum.",
@@ -43,17 +43,17 @@ const posts = {
   "doktorlar-icin-e-imza-e-recete": {
     msg: "Doktor olarak e-imza almak istiyorum.",
     mid: { title: "E-Reçete için e-imzanız hazır mı?", desc: "Hekimler için Ayyıldız e-imza başvurusu WhatsApp üzerinden, evrak gönderimi online.", btn: "Hemen Başvur" },
-    end: { eyebrow: "Hekimler İçin", title: "E-Reçete, MEDULA ve e-Rapor için Ayyıldız e-imza", desc: "Başvurunuzu WhatsApp'tan başlatın, kartınız 1-3 iş gününde elinize ulaşsın. Kurulumu uzaktan birlikte yapalım, muayenehanede zaman kaybetmeyin.", btn: "WhatsApp ile Başvur", prices: true }
+    end: { eyebrow: "Hekimler İçin", title: "E-Reçete, MEDULA ve e-Rapor için Ayyıldız e-imza", desc: "Başvurunuzu WhatsApp'tan başlatın, USB e-imza cihazınız 1-3 iş gününde elinize ulaşsın. Kurulumu uzaktan birlikte yapalım, muayenehanede zaman kaybetmeyin.", btn: "WhatsApp ile Başvur", prices: true }
   },
   "e-imza-ile-e-devlete-giris": {
     msg: "E-imza başvurusu yapmak istiyorum.",
-    mid: { title: "E-Devlet girişi için e-imzanız yok mu?", desc: "Ayyıldız e-imza başvurusu WhatsApp üzerinden, kart 1-3 iş gününde elinizde.", btn: "Başvuruyu Başlat" },
+    mid: { title: "E-Devlet girişi için e-imzanız yok mu?", desc: "Ayyıldız e-imza başvurusu WhatsApp üzerinden, USB e-imza cihazınız 1-3 iş gününde elinizde.", btn: "Başvuruyu Başlat" },
     end: { eyebrow: "Ayyıldız E-İmza", title: "Şifresiz, güvenli e-Devlet girişi için e-imzanızı alın", desc: "Evraklarınızı WhatsApp'tan iletin, e-imzanız adresinize gelsin. Kurulumu uzaktan birlikte yapıyoruz.", btn: "WhatsApp ile Başvur", prices: true }
   },
   "e-imza-mobil-imza-farki": {
     msg: "E-imza fiyatı hakkında bilgi almak istiyorum.",
     mid: { title: "Hangisi size uygun, karar veremediniz mi?", desc: "Kullanım alanınızı yazın, size uygun e-imza paketini önerelim.", btn: "Danış" },
-    end: { eyebrow: "Ayyıldız E-İmza", title: "Kart tipi e-imzada karar verdiyseniz", desc: "Operatör değiştirseniz de geçerliliğini koruyan Ayyıldız e-imzanızı WhatsApp üzerinden başlatın. Kartınız 1-3 iş gününde elinizde.", btn: "WhatsApp ile Yaz", prices: true }
+    end: { eyebrow: "Ayyıldız E-İmza", title: "USB e-imzada karar verdiyseniz", desc: "Operatör değiştirseniz de geçerliliğini koruyan Ayyıldız e-imzanızı WhatsApp üzerinden başlatın. USB e-imza cihazınız 1-3 iş gününde elinizde.", btn: "WhatsApp ile Yaz", prices: true }
   }
 };
 

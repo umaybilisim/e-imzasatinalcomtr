@@ -348,16 +348,16 @@ const blogs = [
   },
   {
     slug: "e-imza-kayip-calinti-hasarli",
-    title: "E-İmza Kartım Kayıp/Çalıntı/Hasarlı — Ne Yapmalıyım? (2026)",
-    h1: "E-İmza Kartım Kayıp/Çalıntı/Hasarlı — Ne Yapmalıyım?",
-    description: "E-imza kartınız kaybolduğunda, çalındığında veya hasar gördüğünde adım adım yapılması gerekenler. PIN/PUK kilidi, sertifika iptali ve yeni kart süreci.",
+    title: "USB E-İmza Cihazım Kayıp/Çalıntı/Hasarlı — Ne Yapmalıyım? (2026)",
+    h1: "USB E-İmza Cihazım Kayıp/Çalıntı/Hasarlı — Ne Yapmalıyım?",
+    description: "USB e-imza cihazınız kaybolduğunda, çalındığında veya hasar gördüğünde adım adım yapılması gerekenler. PIN/PUK kilidi, sertifika iptali ve yeni cihaz süreci.",
     ogTitle: "E-İmza Kayıp/Çalıntı/Hasarlı Rehberi 2026",
-    ogDescription: "Kayıp, çalıntı, hasarlı e-imza kartında acil eylemler, sertifika iptali ve yeni başvuru.",
+    ogDescription: "Kayıp, çalıntı, hasarlı USB e-imza cihazında acil eylemler, sertifika iptali ve yeni başvuru.",
     eyebrow: "Sorun Giderme",
     section: "Sorun Giderme",
     keywords: ["e-imza kayıp", "e-imza çalındı", "e-imza hasarlı", "PIN kilitlendi", "PUK kilitlendi", "e-imza iptal", "sertifika iptali"],
     wordCount: 1600,
-    tldr: "<strong>E-imza kartınız kayıp/çalıntı ise:</strong> derhal AYYILDIZ İMZA'ya başvurarak sertifikanızı askıya aldırın veya iptal ettirin (kötüye kullanım riskini önler). <strong>Hasarlı ise:</strong> sertifika kart üzerinde saklı olduğu için genelde iade veya yeni başvuru gerekir. <strong>PIN 3 kez yanlış → kart bloke</strong> (PUK ile açılır); <strong>PUK 5 kez yanlış → kart kalıcı kilit</strong> (yeni başvuru zorunlu). Tüm işlemlerde WhatsApp +90 850 777 11 45 destek verir.",
+    tldr: "<strong>USB e-imza cihazınız kayıp/çalıntı ise:</strong> derhal AYYILDIZ İMZA'ya başvurarak sertifikanızı askıya aldırın veya iptal ettirin (kötüye kullanım riskini önler). <strong>Hasarlı ise:</strong> sertifika cihaz üzerinde saklı olduğu için genelde iade veya yeni başvuru gerekir. <strong>PIN 3 kez yanlış → cihaz bloke</strong> (PUK ile açılır); <strong>PUK 5 kez yanlış → cihaz kalıcı kilit</strong> (yeni başvuru zorunlu). Tüm işlemlerde WhatsApp +90 850 777 11 45 destek verir.",
     citations: [
       { name: "5070 sayılı Elektronik İmza Kanunu", url: "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5070.pdf" },
       { name: "BTK — ESHS Düzenleyici Çerçevesi", url: "https://www.btk.gov.tr" },
@@ -366,13 +366,13 @@ const blogs = [
     mentions: ["e-imza", "eshs", "nes", "akis"],
     body: `
       <h2>Neden Hızlı Hareket Etmelisiniz?</h2>
-      <p>E-imza kartınız sizin <strong>dijital kimliğinizin fiziksel taşıyıcısıdır</strong>. Kart üçüncü şahsın eline geçerse ve PIN kodunuz da biliniyorsa, adınıza <strong>hukuki değeri ıslak imzaya eşit</strong> işlemler yapılabilir. Kayıp veya çalıntı durumunda saatler bile önemlidir.</p>
-      <p>Hasarlı kart durumunda ise farklı bir aciliyet var: kartınızın <strong>elektronik olarak okunamaması</strong>, çalışmakta olduğunuz beyanname/ihale/reçete sürecini durdurabilir. İkame süreci başlatmak için doğru adımları bilmek zaman kaybını önler.</p>
+      <p>USB e-imza cihazınız sizin <strong>dijital kimliğinizin fiziksel taşıyıcısıdır</strong>. Cihaz üçüncü şahsın eline geçerse ve PIN kodunuz da biliniyorsa, adınıza <strong>hukuki değeri ıslak imzaya eşit</strong> işlemler yapılabilir. Kayıp veya çalıntı durumunda saatler bile önemlidir.</p>
+      <p>Hasarlı cihaz durumunda ise farklı bir aciliyet var: cihazınızın <strong>elektronik olarak okunamaması</strong>, çalışmakta olduğunuz beyanname/ihale/reçete sürecini durdurabilir. İkame süreci başlatmak için doğru adımları bilmek zaman kaybını önler.</p>
 
       <h2>1. Kayıp E-İmza — Ne Yapmalıyım?</h2>
       <div class="steps">
-        <div class="step"><h3>Sakin Kalın, Aramaya Başlayın</h3><p>Son 24 saatte kartı çıkardığınız yerleri (ofis çekmece, laptop çantası, araba) mantıklı bir sırayla arayın. Çoğu kayıp aslında geçici unutmadır.</p></div>
-        <div class="step"><h3>Kart Yoksa: Derhal Sertifikayı İptal Ettirin</h3><p>Sertifikanızın askıya alınması veya iptali için derhal AYYILDIZ İMZA'ya başvurun (iletişim bilgileri: https://www.ayyildizimza.com.tr/). Askı ve iptal işlemleri AYYILDIZ İMZA tarafından yapılır; dilerseniz bize de bilgi verin, süreçte yönlendirelim. İptal sonrası kart artık işlem yapamaz.</p></div>
+        <div class="step"><h3>Sakin Kalın, Aramaya Başlayın</h3><p>Son 24 saatte cihazı çıkardığınız yerleri (ofis çekmece, laptop çantası, araba) mantıklı bir sırayla arayın. Çoğu kayıp aslında geçici unutmadır.</p></div>
+        <div class="step"><h3>Cihaz Yoksa: Derhal Sertifikayı İptal Ettirin</h3><p>Sertifikanızın askıya alınması veya iptali için derhal AYYILDIZ İMZA'ya başvurun (iletişim bilgileri: https://www.ayyildizimza.com.tr/). Askı ve iptal işlemleri AYYILDIZ İMZA tarafından yapılır; dilerseniz bize de bilgi verin, süreçte yönlendirelim. İptal sonrası cihaz artık işlem yapamaz.</p></div>
         <div class="step"><h3>Yeni Başvuru Yapın</h3><p>İptal sonrası yeni bir e-imza almanız gerekir. Yeni başvuru süreci normal başvuruya benzer, 1-3 iş günü sürer.</p></div>
       </div>
 
@@ -381,7 +381,7 @@ const blogs = [
       </div>
 
       <h2>2. Çalıntı E-İmza — Ne Yapmalıyım?</h2>
-      <p>Çalıntı durumunda kayıptan daha ciddi bir risk vardır: kartı alan kişi hedef odaklı olabilir. Adımlar:</p>
+      <p>Çalıntı durumunda kayıptan daha ciddi bir risk vardır: cihazı alan kişi hedef odaklı olabilir. Adımlar:</p>
       <div class="steps">
         <div class="step"><h3>1. Derhal Sertifika İptali</h3><p>Kayıp durumundaki gibi acil olarak AYYILDIZ İMZA'ya başvurun. Çalıntı olduğunu açıkça belirtin — bazı ESHS'ler ekstra güvenlik önlemleri uygular.</p></div>
         <div class="step"><h3>2. Emniyete Suç Duyurusu</h3><p>En yakın karakola veya online e-Devlet üzerinden <strong>hırsızlık suç duyurusu</strong> yapın. Tutanak numarası yeni başvuru sürecinde belge olarak kullanılabilir.</p></div>
@@ -389,8 +389,8 @@ const blogs = [
         <div class="step"><h3>4. Yeni E-İmza Başvurusu</h3><p>İptal onayından sonra yeni e-imza başvurusu yapın. Süreç 1-3 iş günü.</p></div>
       </div>
 
-      <h2>3. Hasarlı E-İmza Kartı</h2>
-      <p>Kart fiziksel olarak hasarlanmış (kırılmış, delinmiş, çipi çıkmış, USB portu bozulmuş) veya elektronik olarak okunamıyorsa:</p>
+      <h2>3. Hasarlı USB E-İmza Cihazı</h2>
+      <p>Cihaz fiziksel olarak hasarlanmış (kırılmış, delinmiş, çipi çıkmış, USB portu bozulmuş) veya elektronik olarak okunamıyorsa:</p>
 
       <h3>Önce Test Edin</h3>
       <ul>
@@ -399,30 +399,30 @@ const blogs = [
         <li>AKİS sürücüsünü güncelleyin</li>
         <li>Bilgisayarı yeniden başlatın</li>
       </ul>
-      <p>Yukarıdakiler işe yaramıyorsa kart gerçekten hasarlı olabilir.</p>
+      <p>Yukarıdakiler işe yaramıyorsa cihaz gerçekten hasarlı olabilir.</p>
 
       <h3>Hasarlı Karttan Kurtarma</h3>
-      <p>Kart hasarlıysa <strong>sertifika kart üzerinde saklı olduğu için genelde kurtarılamaz</strong>. Yani:</p>
+      <p>Cihaz hasarlıysa <strong>sertifika cihaz üzerinde saklı olduğu için genelde kurtarılamaz</strong>. Yani:</p>
       <ul>
         <li>Sertifika hala geçerlidir (iptal edilmemiştir) ama okunamaz</li>
-        <li>Yeni bir karta aynı sertifikayı yükleme çoğunlukla mümkün değildir</li>
+        <li>Yeni bir cihaza aynı sertifikayı yükleme çoğunlukla mümkün değildir</li>
         <li>Genelde <strong>yeni başvuru</strong> gerekir</li>
       </ul>
       <p>Bazı özel durumlarda (fabrikasyon hatası, garantili ürün) ücretsiz değişim mümkün olabilir. ESHS'nizle konuşun.</p>
 
       <h2>4. PIN Kilitlendi (3 Hatalı Deneme)</h2>
-      <p>PIN kodunuzu <strong>3 kez ardışık yanlış girerseniz</strong> kart geçici olarak bloke olur. Bu sorun görece kolay çözülür:</p>
+      <p>PIN kodunuzu <strong>3 kez ardışık yanlış girerseniz</strong> cihaz geçici olarak bloke olur. Bu sorun görece kolay çözülür:</p>
       <div class="steps">
-        <div class="step"><h3>PUK Kodunu Bulun</h3><p>Kart teslim edildiğinde ESHS/bayi tarafından size verilmiş olan <strong>PUK kodu</strong>nu bulun. Genelde tesellüm evrakı, e-posta veya SMS ile iletilir.</p></div>
-        <div class="step"><h3>AKİS'ten Kartı Aç</h3><p>AKİS uygulamasında "PIN Değiştir" veya "Karti Aç" seçeneğini kullanın. PUK kodunu girin, yeni bir PIN belirleyin.</p></div>
-        <div class="step"><h3>Kart Aktif</h3><p>Yeni PIN ile kart tekrar kullanılabilir.</p></div>
+        <div class="step"><h3>PUK Kodunu Bulun</h3><p>Cihaz teslim edildiğinde ESHS/bayi tarafından size verilmiş olan <strong>PUK kodu</strong>nu bulun. Genelde tesellüm evrakı, e-posta veya SMS ile iletilir.</p></div>
+        <div class="step"><h3>AKİS'ten Cihazı Aç</h3><p>AKİS uygulamasında "PIN Değiştir" veya "Karti Aç" seçeneğini kullanın. PUK kodunu girin, yeni bir PIN belirleyin.</p></div>
+        <div class="step"><h3>Cihaz Aktif</h3><p>Yeni PIN ile cihaz tekrar kullanılabilir.</p></div>
       </div>
 
-      <h2>5. PUK Kilitlendi (5 Hatalı Deneme) — Kart Kalıcı Kilit</h2>
-      <p>PUK kodunu <strong>5 kez yanlış girerseniz</strong> kart <strong>kalıcı olarak kilitlenir</strong>. Bu durumda:</p>
+      <h2>5. PUK Kilitlendi (5 Hatalı Deneme) — Cihaz Kalıcı Kilit</h2>
+      <p>PUK kodunu <strong>5 kez yanlış girerseniz</strong> cihaz <strong>kalıcı olarak kilitlenir</strong>. Bu durumda:</p>
       <ul>
-        <li>Kart bir daha açılamaz</li>
-        <li>Sertifika hala geçerli ama karta erişilemez</li>
+        <li>Cihaz bir daha açılamaz</li>
+        <li>Sertifika hala geçerli ama cihaza erişilemez</li>
         <li>Yeni başvuru gerekir</li>
       </ul>
       <div class="callout">
@@ -435,15 +435,15 @@ const blogs = [
         <li><strong>Belge:</strong> Kimlik fotoğrafı (bireysel) veya vergi levhası + imza sirküleri (firma)</li>
         <li><strong>Süre:</strong> 1-3 iş günü</li>
         <li><strong>Fiyat:</strong> Standart e-imza paket fiyatı (2.750-3.750 TL)</li>
-        <li><strong>Kalan süre:</strong> Eski karttaki kalan süre yeni karta yansımaz (çoğunlukla). Yeni sertifikanın tam süresi verilir.</li>
+        <li><strong>Kalan süre:</strong> Eski karttaki kalan süre yeni cihaza yansımaz (çoğunlukla). Yeni sertifikanın tam süresi verilir.</li>
       </ul>
 
-      <h2>Kartınızı Nasıl Korursunuz?</h2>
+      <h2>Cihazınızı Nasıl Korursunuz?</h2>
       <p>Yaşanmış acı deneyimlere dayanarak öneriler:</p>
       <ul>
         <li><strong>PIN'i asla yazmayın:</strong> Cüzdanınızda, bilgisayarınızda, e-postada PIN yazılmamalıdır.</li>
         <li><strong>PIN'i kimseyle paylaşmayın:</strong> Aile, iş arkadaşı, teknik servis dahil.</li>
-        <li><strong>Kartı ayrı taşıyın:</strong> USB token'ı laptop çantasında değil, cebinizde veya kart cüzdanında.</li>
+        <li><strong>Cihazı ayrı taşıyın:</strong> USB token'ı laptop çantasında değil, cebinizde veya cüzdanınızda.</li>
         <li><strong>PUK'u güvenli sakla:</strong> PUK e-postasını farklı bir yerde arşivleyin.</li>
         <li><strong>Yenileme takibi:</strong> Sertifika süresi bitmeden 1 ay önce hatırlatma kurun.</li>
       </ul>
