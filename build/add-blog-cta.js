@@ -15,7 +15,7 @@ const path = require("path");
 const BLOG = path.join(__dirname, "..", "blog");
 const MARK = "<!-- BLOG-CTA-V1 -->";
 const WA = "https://wa.me/908507771145?text=";
-const SITE_PREFIX = "Merhaba, eimzasatinal.com.tr sitesinden yazıyorum. ";
+const SITE_PREFIX = "Merhaba, e-imzasatinal.com.tr sitesinden yazıyorum. ";
 
 const PRICES = `<div class="blog-cta__prices"><span>1 Yıl 3.000 TL</span><span>2 Yıl 3.500 TL</span><span>3 Yıl 4.000 TL</span><span>KDV dahil</span></div>`;
 

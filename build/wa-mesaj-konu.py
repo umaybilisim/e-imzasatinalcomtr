@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """WhatsApp linklerindeki hazır mesajları sayfa konusuna göre düzenler (idempotent).
 
-Kural: Her mesaj "Merhaba, eimzasatinal.com.tr sitesinden yazıyorum. " ile başlar ve
+Kural: Her mesaj "Merhaba, e-imzasatinal.com.tr sitesinden yazıyorum. " ile başlar ve
 konu kelimesini (e-imza / KEP / e-fatura / e-arşiv / e-mühür / zaman damgası / HSM) içerir.
 WhatsApp botu sektörü bu kelimeden anlar.
 Kullanım: python build/wa-mesaj-konu.py
@@ -10,7 +10,7 @@ import io, os, re, sys, glob, urllib.parse
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PREFIX = "Merhaba, eimzasatinal.com.tr sitesinden yazıyorum. "
+PREFIX = "Merhaba, e-imzasatinal.com.tr sitesinden yazıyorum. "
 KEYWORDS = ["mali mühür", "e-imza", "kep", "e-fatura", "e-arşiv", "e-mühür", "zaman damgası", "hsm"]
 
 def page_topic(rel):

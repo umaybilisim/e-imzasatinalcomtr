@@ -5,7 +5,7 @@
  *   2. e-imza-hatalari-ve-cozumleri ("java e imza", "e imza surucu", "bilgisayar e imzayi gormuyor", hata mesajlari)
  */
 const WA = "https://wa.me/908507771145?text=";
-const wa = (msg) => WA + encodeURIComponent("Merhaba, eimzasatinal.com.tr sitesinden yazıyorum. " + msg);
+const wa = (msg) => WA + encodeURIComponent("Merhaba, e-imzasatinal.com.tr sitesinden yazıyorum. " + msg);
 
 const PRICES = `<div class="blog-cta__prices"><span>1 Yıl 3.000 TL</span><span>2 Yıl 3.500 TL</span><span>3 Yıl 4.000 TL</span><span>KDV dahil</span></div>`;
 

@@ -223,7 +223,7 @@ ${sources}
       </section>
     </article>
     <div class="center" style="margin-top:32px">
-      <a href="https://wa.me/908507771145?text=Merhaba%2C%20eimzasatinal.com.tr%20sitesinden%20yazıyorum.%20E-imza%20başvurusu%20yapmak%20istiyorum." class="btn btn--wa btn--lg" target="_blank" rel="noopener">WhatsApp ile Başvur</a>
+      <a href="https://wa.me/908507771145?text=Merhaba%2C%20e-imzasatinal.com.tr%20sitesinden%20yazıyorum.%20E-imza%20başvurusu%20yapmak%20istiyorum." class="btn btn--wa btn--lg" target="_blank" rel="noopener">WhatsApp ile Başvur</a>
       <a href="../blog" class="btn btn--ghost btn--lg" style="margin-left:12px">Tüm Yazılar</a>
     </div>
   </div>
@@ -261,7 +261,7 @@ ${related}
   </div>
 </div>
 <a href="https://wa.me/908507771145" class="fab-wa" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
-<script defer src="../assets/js/main.js?v=20261127"></script>
+<script defer src="../assets/js/main.js?v=20261127b"></script>
 </body>
 </html>`;
 }

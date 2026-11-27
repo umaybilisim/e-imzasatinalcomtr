@@ -102,7 +102,7 @@
   var WA_NUMBER = "908507771145";
   // Mesaj sayfa konusunu (e-imza / KEP / e-fatura / e-arşiv) içerir — WhatsApp botu sektörü buradan anlar.
   // Statik linkler build/wa-mesaj-konu.py ile ayarlanır; burası buton, popup ve metinsiz linkler içindir.
-  var WA_PREFIX = "Merhaba, eimzasatinal.com.tr sitesinden yazıyorum. ";
+  var WA_PREFIX = "Merhaba, e-imzasatinal.com.tr sitesinden yazıyorum. ";
   var pageFile = (location.pathname.split("/").pop() || "").toLowerCase();
   var WA_TOPIC_TEXT = "E-imza hakkında bilgi almak istiyorum.";
   if (pageFile.indexOf("kep") !== -1) WA_TOPIC_TEXT = "KEP adresi hakkında bilgi almak istiyorum.";
